@@ -126,4 +126,31 @@
 	.dark :global(td) {
 		color: #eee;
 	}
+
+	.dark :global(.week-card),
+	.dark :global(.week-card.locked) {
+		background: #2a2a2a !important;
+		border-color: #555;
+	}
+
+	.dark :global(.week-card.available) {
+		border-color: #33d6a6;
+	}
+
+	.dark :global(.week-card.available:hover) {
+		border-color: #af98ff;
+	}
+
+	.dark :global(.week-card .week-number) {
+		color: #ccc;
+	}
+
+	.dark :global(.week-card.available .week-number),
+	.dark :global(.week-card .week-title) {
+		color: #eee;
+	}
+
+	.dark :global(img:not(.dark-toggle img)) {
+		filter: invert(1);
+	}
 </style>
